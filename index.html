@@ -15,48 +15,143 @@
 </head>
 <body class=" text-white  bg-[url(../images/mjh_shikder-technology-6873011.jpg)] lg:bg-[url(../images/mjh_shikder-technology-6873010.jpg)] bg-cover bg-center ">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2  focus:rounded-lg focus:px-4 focus:py-2 "> Ga naar de inhoud </a>
-
+    <div class="max-w-6xl mx-auto p-4">
     <div class="grid grid-cols-1 lg:grid-cols-4 gap-4 ">
         
         <div class="lg:col-span-3 flex flex-col">
-            <header class="border-2 rounded-3xl p-6 flex-1 flex flex-col items-center">
-            <figure><img src="images/logo2.png" alt="logo" class="w-100"></figure>
-            <p><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="portfolio.html" class=" border rounded-lg px-3 py-6 ">Ontdek meer hier</a></p>
-            </header>
+            <header class="border-2 h-full rounded-2xl p-6 relative">
+
+        <div class="mt-4 md:mt-0 md:absolute md:top-6 md:right-6">
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border px-3 py-2 peer-focus visible:outline-2 md:hidden">
+            Menu
+        </label>
+
+        <nav aria-label="Hoofdmenu"
+             class="hidden peer-checked:block md:block md:w-auto">
+             <ul class="mt-4 md:mt-0 flex flex-col gap-2 text-left">
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="index.html" aria-current="page">Home</a>
+                </li>
+
+                <li>
+                <input type="checkbox" id="portfolio-knop" class="peer/portfolio sr-only">
+
+                <label
+                for="portfolio-knop"
+                class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                Portfolio
+                </label>
+
+                <ul class="hidden peer-checked/portfolio:block mt-2 ml-8 text-sm space-y-1">
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="portfolio.html">
+                        - Overzicht
+                        </a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="project-webwiz.html">
+                        - Project Webwiz
+                    </a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project2.html">- Project 2</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project3.html">- Project 3</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project4.html">- Project 4</a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project5.html">- Project 5</a>
+                    </li>
+
+                    <li><a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project6.html">- Project 6</a></li>
+                </ul>
+                
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="contact.html">
+                    Contact
+                </a>
+                </li>
+
+            </ul>
+
+            
+
+        </nav>
+
+    </div>
+
+    <div class="flex flex-col items-center">
+
+        <h1 class="text-2xl font-bold mb-4 text-center">
+            Systeem- en netwerkbeheer
+        </h1>
+
+        <figure>
+            <img src="images/logo2.png" alt="logo" class="w-100">
+        </figure>
+
+        <p>
+            <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 border rounded-lg px-3 py-6"
+               href="portfolio.html">
+                Ontdek meer hier
+            </a>
+        </p>
+
+    </div>
+
+</header>
             <main></main>
             
         </div>
 
-    <div class="flex flex-col gap-4">
-        <input type="checkbox" id="menu-knop" class="peer sr-only" />
-        <label for="menu-knop" class="cursor-pointer rounded-lg border px-3 py-2 peer-focus visible:outline-2 md:hidden">Menu</label>
-        <nav aria-label="Hoofdmenu" class="border-2 rounded-2xl p-4 hidden w-full peer-checked:block md:block md:w-auto">
+    
+        
+        <aside id="inhoud" class="border-2 rounded-2xl p-6 flex-1 bg-black/60">
+            <article>
             
-        <ul class="flex flex-col gap-2 text-center">
-        <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="index.html" aria-current="page" >Home</a></li>
-         <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="portfolio.html" >Portfolio</a></li>
-          <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="project.html" >Project</a></li>
-           <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="contact.html" >Contact</a></li>
-           </ul>
-           
-        </nav>
-        <aside id="inhoud"class="border-2 rounded-2xl p-6 flex-1 bg-black/50 ">
-        <article>
-            
-            <h2 class="text-xl font-bold mb-4">Wie ben ik?</h2>
-            <figure><img src="images/IMG_4830.JPG" alt="Portret" class="w-50"></figure>
-            <p class="text-sm leading-relaxed">
-            Ik ben Xander, een gemotiveerde student met een grote interesse in technologie en IT. Momenteel verdiep ik mij in systeem- en netwerkbeheer, waarbij ik vooral geïnteresseerd ben in het onderhouden, beveiligen en verbeteren van IT-systemen en netwerken. Hoewel ik nog aan het begin van mijn opleiding sta en nog veel moet bijleren, ben ik iemand die graag nieuwe dingen ontdekt en problemen probeert op te lossen. Ik werk nauwkeurig, leer snel en geef niet snel op wanneer iets niet meteen lukt. Daarnaast ben ik sociaal, werk ik graag samen met anderen en ben ik bereid om verantwoordelijkheid op te nemen.
-            Mijn doel is om tijdens mijn opleiding zoveel mogelijk praktijkervaring en kennis op te bouwen. Op termijn wil ik mij ontwikkelen tot een betrouwbare IT-professional die voor verschillende taken binnen systeem- en netwerkbeheer kan worden ingezet.
-            Op dit moment heb ik nog geen uitgebreide lijst met behaalde certificaten, maar mijn portfolio zal mijn groei doorheen de opleiding tonen. Naarmate ik meer kennis, vaardigheden en certificaten behaal, zal ik deze hier toevoegen.
-            </p>
-        </article>
+                <h2 class="text-xl font-bold mb-4">Wie ben ik?</h2>
+                <figure><img src="images/IMG_4830.JPG" alt="Portret" class="w-50"></figure>
+                <p class="text-sm leading-relaxed">
+                    Ik ben Xander, een gemotiveerde student met een grote interesse in technologie en IT. Momenteel verdiep ik mij in systeem- en netwerkbeheer, waarbij ik vooral geïnteresseerd ben in het onderhouden, beveiligen en verbeteren van IT-systemen en netwerken. Hoewel ik nog aan het begin van mijn opleiding sta en nog veel moet bijleren, ben ik iemand die graag nieuwe dingen ontdekt en problemen probeert op te lossen. Ik werk nauwkeurig, leer snel en geef niet snel op wanneer iets niet meteen lukt. Daarnaast ben ik sociaal, werk ik graag samen met anderen en ben ik bereid om verantwoordelijkheid op te nemen.
+                    Mijn doel is om tijdens mijn opleiding zoveel mogelijk praktijkervaring en kennis op te bouwen. Op termijn wil ik mij ontwikkelen tot een betrouwbare IT-professional die voor verschillende taken binnen systeem- en netwerkbeheer kan worden ingezet.
+                    Op dit moment heb ik nog geen uitgebreide lijst met behaalde certificaten, maar mijn portfolio zal mijn groei doorheen de opleiding tonen. Naarmate ik meer kennis, vaardigheden en certificaten behaal, zal ik deze hier toevoegen.
+                </p>
+            </article>
         </aside>
-    </div>
     </div>
 
     <footer class="border-2 rounded-2xl p-4 mt-4">
-        <p>info, links, ...</p>
-    </footer>
+
+    <h2 class="font-bold text-lg">Bedankt voor je bezoek</h2>
+
+    <p class="mt-2">
+        Deze website werd gemaakt als onderdeel van mijn opleiding
+        Systeem- en Netwerkbeheer aan AP Hogeschool.
+    </p>
+
+    <p class="mt-2">
+        Laatste update: december 2026
+    </p>
+
+</footer>
+    </div>
 </body>
 </html>

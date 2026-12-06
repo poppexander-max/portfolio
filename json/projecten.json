@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Project Webwiz",
+        "samenvatting": "Schoolproject in Packettracer voor denkbeeldig bedrijf.",
+        "afbeelding": "images/Webwiz.png",
+        "alt": "Screenshot van portfolio website",
+        "link": "project-Webwiz.html"
+    },
+    {
+        "titel": "Project 2",
+        "samenvatting": "Toekomstige projecten.",
+        "afbeelding": "images/placeholder.png",
+        "alt": "Project binnenkort beschikbaar",
+        "link": "project2.html"
+    },
+    {
+        "titel": "Project 3",
+        "samenvatting": "Toekomstige projecten.",
+        "afbeelding": "images/placeholder.png",
+        "alt": "Project binnenkort beschikbaar",
+        "link": "project3.html"
+    },
+    {
+        "titel": "Project 4",
+        "samenvatting": "Toekomstige projecten.",
+        "afbeelding": "images/placeholder.png",
+        "alt": "Project binnenkort beschikbaar",
+        "link": "project4.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "Toekomstige projecten.",
+        "afbeelding": "images/placeholder.png",
+        "alt": "Project binnenkort beschikbaar",
+        "link": "project5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "Toekomstige projecten.",
+        "afbeelding": "images/placeholder.png",
+        "alt": "Project binnenkort beschikbaar",
+        "link": "project6.html"
+    }
+]

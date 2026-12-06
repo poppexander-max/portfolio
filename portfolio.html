@@ -9,9 +9,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Miranda+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/tailwind.css">
+   <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-    
+    <script defer src="js/portfolio.js"></script>
 </head>
 <body class=" text-white  bg-[url(../images/mjh_shikder-technology-6873011.jpg)] lg:bg-[url(../images/mjh_shikder-technology-6873010.jpg)] bg-cover bg-center ">
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2  focus:rounded-lg focus:px-4 focus:py-2 "> Ga naar de inhoud </a>
@@ -19,37 +19,121 @@
     <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
         <div class="lg:col-span-3 flex-col">
     <header class="border-2 rounded-2xl p-6 mb-4 flex justify-between ">
-        <h1 class="text-2xl font-bold">Prortfolio</h1>
+        <div>
+            <h1 class="text-2xl font-bold">Portfolio</h1>
+
+            <a href="index.html">
+            <img src="images/logo2.png"
+             alt="Logo Xander Poppe"
+             class="w-16 mt-3">
+            </a>
+        </div>
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label for="menu-knop" class="cursor-pointer rounded-lg border px-3 py-2 peer-focus visible:outline-2 md:hidden">Menu</label>
-        <nav aria-label="Hoofdmenu" class=" hidden peer-checked:block md:block md:w-auto">
-            <ul class="flex flex-col gap-2 text-center">
-        <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="index.html" >Home</a></li>
-         <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="portfolio.html" aria-current="page" >Portfolio</a></li>
-          <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="project.html"  >Project</a></li>
-           <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="contact.html" >Contact</a></li>
-           </ul>
+
+
+        <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block md:w-auto">
+
+            <ul class="flex flex-col gap-2 text-left">
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="index.html">Home</a>
+                </li>
+
+                <li>
+                <input type="checkbox" id="portfolio-knop" class="peer/portfolio sr-only">
+
+                <label
+                for="portfolio-knop"
+                class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                Portfolio
+                </label>
+
+                <ul class="hidden peer-checked/portfolio:block mt-2 ml-8 text-sm space-y-1">
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="portfolio.html" aria-current="page">
+                        - Overzicht
+                        </a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="project-webwiz.html">
+                        - Project Webwiz
+                    </a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project2.html">- Project 2</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project3.html">- Project 3</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project4.html">- Project 4</a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project5.html">- Project 5</a>
+                    </li>
+
+                    <li><a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project6.html">- Project 6</a></li>
+                </ul>
+                
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="contact.html">
+                    Contact
+                </a>
+                </li>
+
+            </ul>
+
         </nav>
+
+
     </header>
-    <main id="inhoud" class=" border-2 rounded-lg rounded-2xl p-6 flex-1" >
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
-        <figure class="text-center"><img src="images/soon.jpg" alt="wit" class="w-48 mt-2"><figcaption>project1</figcaption></figure>
-        
-         <figure class="text-center"><img src="images/soon.jpg" alt="wit" class="w-48 mt-2"><figcaption>project2</figcaption></figure>
-        
-         <figure class="text-center"><img src="images/soon.jpg" alt="wit" class="w-48 mt-2"><figcaption>project3</figcaption></figure>
-        
-         <figure class="text-center"><img src="images/soon.jpg" alt="wit" class="w-48 mt-2"><figcaption>project4</figcaption></figure>
-        
-         <figure class="text-center"><img src="images/soon.jpg" alt="wit" class="w-48 mt-2"><figcaption>project5</figcaption></figure>
-        
-         <figure class="text-center"><img src="images/soon.jpg" alt="wit"class="w-48"><figcaption>project6</figcaption></figure>
-        
+    <main id="inhoud" class="border-2 rounded-2xl p-6 flex-1">
+    <h2 class="text-2xl font-bold mb-4">Mijn Projecten</h2>
+
+    <p id="melding" role="status" class="mb-4">
+        Projecten laden...
+    </p>
+
+    <div id="lijst"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    </div>
+</main>
+
+<template id="sjabloon">
+    <article class="border rounded-xl overflow-hidden bg-black/30">
+        <img
+            data-veld="afbeelding"
+            src="images/soon.jpg"
+            alt=""
+            class="h-40 w-full object-cover">
+
+        <div class="p-4">
+            <h3 data-veld="titel" class="text-lg font-bold"></h3>
+
+            <p data-veld="samenvatting" class="mt-2 text-sm"></p>
+
+            <a
+                data-veld="link"
+                href="#"
+                class="inline-block mt-3 text-blue-400 underline">
+            </a>
         </div>
-    </main>
+    </article>
+</template>
     </div>
     <div>
-    <aside class="border-2 rounded-lg rounded-2xl p-6 ">
+    <aside class="border-2  rounded-2xl p-6 ">
       
         <figure><img src="images/les.jpg" alt="wit" class="mt-2"></figure>
         <h2 class="text-xl font-bold mb-4 ">Over Mij en Mijn Opleiding</h2>
@@ -62,12 +146,20 @@
     </aside>
     </div>
     </div>
-    <footer class="border-2 rounded-lg rounded-2xl p-4 mt-4">
-        
-        
-        <p>random</p>
-   
-    </footer>
+    <footer class="border-2 rounded-2xl p-4 mt-4">
+
+    <h2 class="font-bold text-lg">Bedankt voor je bezoek</h2>
+
+    <p class="mt-2">
+        Deze website werd gemaakt als onderdeel van mijn opleiding
+        Systeem- en Netwerkbeheer aan AP Hogeschool.
+    </p>
+
+    <p class="mt-2">
+        Laatste update: december 2026
+    </p>
+
+</footer>
     </div>
 </body>
 </html>

@@ -11,6 +11,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Miranda+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
    
 </head>
 <body class=" text-white  bg-[url(../images/mjh_shikder-technology-6873010.jpg)] lg:bg-[url(../images/mjh_shikder-technology-6873010.jpg)] bg-cover bg-center ">
@@ -19,16 +22,81 @@
     <div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
         <div class="lg:col-span-3">
     <header class="border-2 rounded-2xl p-6 mb-4 flex justify-between ">
-        <h1 class="text-2xl font-bold">Contact</h1>
+        <div>
+            <h1 class="text-2xl font-bold">Contact</h1>
+
+            <a href="index.html">
+            <img src="images/logo2.png"
+             alt="Logo Xander Poppe"
+             class="w-16 mt-3">
+            </a>
+        </div>
+
+
          <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label for="menu-knop" class="cursor-pointer rounded-lg border px-3 py-2 peer-focus visible:outline-2 md:hidden">Menu</label>
-        <nav aria-label="Hoofdmenu" class=" hidden peer-checked:block md:block md:w-auto">
-            <ul class="flex flex-col gap-2 text-center">
-        <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="index.html"  >Home</a></li>
-         <li><a  class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700'href="portfolio.html" >Portfolio</a></li>
-          <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="project.html" >Project</a></li>
-           <li><a class='focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700' href="contact.html" aria-current="page" >Contact</a></li>
-           </ul>
+        <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block md:w-auto">
+
+            <ul class="flex flex-col gap-2 text-left">
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="index.html">Home</a>
+                </li>
+
+                <li>
+                <input type="checkbox" id="portfolio-knop" class="peer/portfolio sr-only">
+
+                <label
+                for="portfolio-knop"
+                class="cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                Portfolio
+                </label>
+
+                <ul class="hidden peer-checked/portfolio:block mt-2 ml-8 text-sm space-y-1">
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="portfolio.html">
+                        - Overzicht
+                        </a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                       href="project-webwiz.html">
+                        - Project Webwiz
+                    </a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project2.html">- Project 2</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project3.html">- Project 3</a>
+                    </li>
+
+                    <li>
+                        <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project4.html">- Project 4</a>
+                    </li>
+
+                    <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project5.html">- Project 5</a>
+                    </li>
+
+                    <li><a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="project6.html">- Project 6</a></li>
+                </ul>
+                
+
+                <li>
+                    <a class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    href="contact.html"aria-current="page">
+                    Contact
+                </a>
+                </li>
+                
+            </ul>
+            
         </nav>
     </header>
     <main id="inhoud" class="border-2 rounded-2xl p-6">
@@ -45,9 +113,9 @@
     </main>
     </div>
     <div>
-    <aside class="border-2 rounded-2xl p-6 ">
+    <aside class="border-2 rounded-2xl h-full p-6 ">
       
-        <figure><img src="images/map.png" alt="wit" class="mt-2"></figure>
+        <div id="kaart" class="h-64 rounded-xl mt-2"></div>
        
         <p>Rupelmonde is het dorp waar ik woon en opgroei. Gelegen tussen Antwerpen en Gent biedt het een rustige omgeving, terwijl de grotere steden toch nooit ver weg zijn. Het is een plek met een rijke geschiedenis, gelegen aan de Schelde, maar voor mij is het vooral de plaats waar ik dagelijks bezig ben met mijn studies, projecten en interesses.</p>
        
@@ -78,5 +146,7 @@
         <p>Je ingevulde bericht en data gebruik ik alleen om je vraag te beantwoorden.</p>
     </footer>
     </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script defer src="js/contact-kaart.js"></script>
 </body>
 </html>
