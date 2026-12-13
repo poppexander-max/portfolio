@@ -246,9 +246,6 @@
   .inline-block {
     display: inline-block;
   }
-  .table {
-    display: table;
-  }
   .h-40 {
     height: calc(var(--spacing) * 40);
   }
@@ -257,9 +254,6 @@
   }
   .h-full {
     height: 100%;
-  }
-  .min-h-screen {
-    min-height: 100vh;
   }
   .w-16 {
     width: calc(var(--spacing) * 16);
@@ -282,14 +276,8 @@
   .flex-1 {
     flex: 1;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .cursor-pointer {
     cursor: pointer;
-  }
-  .resize {
-    resize: both;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -339,9 +327,6 @@
     margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
     margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
   }
-  .self-start {
-    align-self: flex-start;
-  }
   .overflow-hidden {
     overflow: hidden;
   }
@@ -362,9 +347,6 @@
     border-style: var(--tw-border-style);
     border-width: 2px;
   }
-  .bg-black {
-    background-color: var(--color-black);
-  }
   .bg-black\/30 {
     background-color: color-mix(in srgb, #000 30%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -380,8 +362,8 @@
   .bg-\[url\(\.\.\/images\/achtergrond-verticaal\.jpg\)\] {
     background-image: url(../images/achtergrond-verticaal.jpg);
   }
-  .bg-\[url\(\.\.\/images\/achtergrondverticaal\.jpg\)\] {
-    background-image: url(../images/achtergrondverticaal.jpg);
+  .bg-\[url\(\.\.\/images\/achtergrond-verticaal\.webp\)\] {
+    background-image: url(../images/achtergrond-verticaal.webp);
   }
   .bg-cover {
     background-size: cover;
@@ -413,19 +395,12 @@
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
   }
-  .text-center {
-    text-align: center;
-  }
   .text-left {
     text-align: left;
   }
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
-  }
-  .text-6xl {
-    font-size: var(--text-6xl);
-    line-height: var(--tw-leading, var(--text-6xl--line-height));
   }
   .text-lg {
     font-size: var(--text-lg);
@@ -469,10 +444,6 @@
   }
   .underline {
     text-decoration-line: underline;
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   :is(:where(.peer):checked ~ .peer-checked\:block) {
     display: block;
@@ -565,8 +536,8 @@
     .lg\:bg-\[url\(\.\.\/images\/achtergrond-horizontaal\.jpg\)\] {
       background-image: url(../images/achtergrond-horizontaal.jpg);
     }
-    .lg\:bg-\[url\(\.\.\/images\/achtergrondhorizontaal\.jpg\)\] {
-      background-image: url(../images/achtergrondhorizontaal.jpg);
+    .lg\:bg-\[url\(\.\.\/images\/achtergrond-horizontaal\.webp\)\] {
+      background-image: url(../images/achtergrond-horizontaal.webp);
     }
   }
 }
