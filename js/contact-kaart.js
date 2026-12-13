@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.1276, 4.2860], 14);
+const kaart = L.map("kaart").setView([51.1276, 4.2860], 10);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: "&copy; OpenStreetMap contributors"

@@ -28,7 +28,9 @@ fetch("json/projecten.json")
             const afbeelding =
                 kaartje.querySelector('[data-veld="afbeelding"]');
 
-            afbeelding.src = project.afbeelding;
+            afbeelding.src = project.afbeelding 
+           
+
             afbeelding.alt = project.alt;
 
             kaartje.querySelector('[data-veld="titel"]').textContent =
@@ -41,7 +43,7 @@ fetch("json/projecten.json")
                 kaartje.querySelector('[data-veld="link"]');
 
             link.href = project.link;
-            link.textContent = "Meer over " + project.titel;
+            link.textContent = "Meer info";
 
             lijst.append(kaartje);
         }
